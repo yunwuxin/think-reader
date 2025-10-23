@@ -1,0 +1,22 @@
+{
+  "name": "yunwuxin/think-reader",
+  "description": "file content reader",
+  "license": "Apache-2.0",
+  "authors": [
+    {
+      "name": "yunwuxin",
+      "email": "448901948@qq.com"
+    }
+  ],
+  "require": {
+    "phpoffice/phpspreadsheet": "^5.1",
+    "phpoffice/phpword": "^1.4",
+    "phpoffice/phppresentation": "^0.9.0",
+    "smalot/pdfparser": "^2.12"
+  },
+  "autoload": {
+    "psr-4": {
+      "think\\reader\\": "src"
+    }
+  }
+}
